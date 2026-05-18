@@ -1,2 +1,5 @@
-# bkagrohub-app
-Simple web project built with CodeXero for learning and community building.
+bkagrohub-app
+
+My first repository created with CodeXero and GitHub.
+
+Built by @bkagrohub 🚀
